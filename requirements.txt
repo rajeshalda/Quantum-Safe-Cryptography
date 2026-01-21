@@ -1,0 +1,17 @@
+# Quantum-Safe Cryptography Demo - Dependencies
+
+# Traditional Cryptography
+cryptography>=41.0.0
+
+# Post-Quantum Cryptography (NIST-approved algorithms)
+# liboqs-python provides ML-KEM (Kyber) and ML-DSA (Dilithium)
+liboqs-python>=0.10.0
+
+# Visualization and Terminal UI
+rich>=13.7.0
+
+# Performance Benchmarking
+colorama>=0.4.6
+
+# Optional: For additional visualizations
+# matplotlib>=3.8.0

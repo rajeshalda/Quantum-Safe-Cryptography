@@ -1,0 +1,17 @@
+# Alternative Dependencies (if liboqs-python fails on Windows)
+
+# Traditional Cryptography
+cryptography>=41.0.0
+
+# Alternative: Pure Python PQC (slower but works everywhere)
+# Uses pqcrypto package which has pure Python implementations
+pqcrypto>=0.1.0
+
+# Visualization and Terminal UI
+rich>=13.7.0
+
+# Performance Benchmarking
+colorama>=0.4.6
+
+# Note: pqcrypto is slower than liboqs but works on all platforms
+# For production, use liboqs or native implementations

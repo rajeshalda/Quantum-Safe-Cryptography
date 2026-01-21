@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(mkdir:*)",
+      "Bash(tree:*)",
+      "Bash(python:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(chcp 65001)",
+      "Bash(set PYTHONIOENCODING=utf-8:*)"
+    ]
+  }
+}
